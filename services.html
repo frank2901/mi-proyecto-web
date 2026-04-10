@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | DANYTECH - Soluciones Tecnológicas Profesionales</title>
+    <meta name="description" content="Detalle de nuestros servicios de cableado estructurado, redes y soluciones WiFi.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .service-detail-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(10, 11, 30, 0.7), rgba(10, 11, 30, 0.9)), url('img/cabling_hero_carousel_1773244159634.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .service-section {
+            padding: 6rem 5%;
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+        
+        .service-section:nth-child(even) {
+            flex-direction: row-reverse;
+            background: rgba(255,255,255,0.02);
+        }
+        
+        .service-image {
+            flex: 1;
+            border-radius: 30px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--neon-shadow);
+            position: relative;
+            height: 400px;
+        }
+        
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+        }
+        
+        .service-image img.active {
+            opacity: 1;
+        }
+        
+        .service-image:hover img.active {
+            transform: scale(1.05);
+        }
+        
+        .service-text {
+            flex: 1;
+        }
+        
+        .service-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-blue);
+        }
+        
+        .service-features {
+            list-style: none;
+            margin-top: 2rem;
+        }
+        
+        .service-features li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .service-features li::before {
+            content: '✓';
+            color: var(--accent-blue);
+            font-weight: bold;
+        }
+
+        @media (max-width: 968px) {
+            .service-section, .service-section:nth-child(even) {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">DANYTECH</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="services.html">Servicios</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="contact.html" class="btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.8rem;">COTIZAR AHORA</a>
+    </header>
+
+    <main>
+        <section class="service-detail-hero">
+            <div class="scroll-reveal">
+                <h1>Nuestras Soluciones</h1>
+                <p style="font-size: 1.2rem; color: var(--text-dim); max-width: 800px; margin: 0 auto;">Infraestructura robusta y conectividad inteligente para empresas que no se detienen.</p>
+            </div>
+        </section>
+
+        <!-- Cabling Section -->
+        <section class="service-section">
+            <div class="service-image scroll-reveal">
+                <img src="img/structured_cabling_section_1773244252649.png" alt="Cableado Estructurado">
+            </div>
+            <div class="service-text scroll-reveal">
+                <h2>Cableado Estructurado</h2>
+                <p>Diseñamos e instalamos sistemas de cableado que sirven como la base de su red de comunicaciones. Utilizamos materiales de primera calidad para asegurar una transferencia de datos fluida y escalable.</p>
+                <ul class="service-features">
+                    <li>Certificación de puntos CAT6 y CAT6A</li>
+                    <li>Organización de racks y gabinetes</li>
+                    <li>Instalación de fibra óptica monomodo y multimodo</li>
+                    <li>Mantenimiento preventivo y correctivo</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Comms Section -->
+        <section class="service-section">
+            <div class="service-image scroll-reveal">
+                <img src="img/networking_switch_section_1773244288729.png" alt="Equipos de Red">
+            </div>
+            <div class="service-text scroll-reveal">
+                <h2>Equipos de Comunicación</h2>
+                <p>Proveemos y configuramos el hardware necesario para que su red funcione de manera óptima y segura. Desde switches administrables hasta firewalls de alto rendimiento.</p>
+                <ul class="service-features">
+                    <li>Switching Level 2 y Level 3</li>
+                    <li>Routing industrial y balanceo de carga</li>
+                    <li>Seguridad perimetral y VPNs</li>
+                    <li>Gestión centralizada en la nube</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- WiFi Section -->
+        <section class="service-section">
+            <div class="service-image scroll-reveal mini-slider" data-interval="3500">
+                <img src="https://static.bhphoto.com/images/images500x500/1498144000_1310570.jpg" alt="Ubiquiti NanoBeam AC Gen2" class="active">
+                <img src="https://static.bhphoto.com/images/images500x500/1498144000_1310569.jpg" alt="Ubiquiti LiteBeam AC Gen2">
+                <img src="https://static.bhphoto.com/images/images500x500/1498144000_1310571.jpg" alt="Ubiquiti PowerBeam AC Gen2">
+            </div>
+            <div class="service-text scroll-reveal">
+                <h2>Antenas y Soluciones WiFi</h2>
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 2rem;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Ubiquiti_Logo_2023.svg" alt="Ubiquiti Logo" style="width: 50px; height: 50px; filter: grayscale(1) invert(1) brightness(2);">
+                    <h2 style="margin-bottom: 0;">Soluciones Ubiquiti</h2>
+                </div>
+                <p>Llevamos la conexión donde otros no llegan. Somos especialistas en la implementación de infraestructura <strong>Ubiquiti Networks</strong>, utilizando sus ecosistemas líderes para garantizar estabilidad y rendimiento superior.</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 2rem;">
+                    <div style="background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: 20px; border: 1px solid var(--glass-border);">
+                        <h4 style="color: var(--accent-blue); margin-bottom: 1rem;">UniFi Ecosystem</h4>
+                        <ul class="service-features" style="margin-top: 0;">
+                            <li>WiFi 6 Access Points</li>
+                            <li>Switches Enterprise</li>
+                            <li>Security Gateways</li>
+                        </ul>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: 20px; border: 1px solid var(--glass-border);">
+                        <h4 style="color: var(--accent-blue); margin-bottom: 1rem;">AirMax Wireless</h4>
+                        <ul class="service-features" style="margin-top: 0;">
+                            <li>Enlaces LiteBeam AC</li>
+                            <li>PowerBeam Gen2</li>
+                            <li>Sectores Rocket</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="text-align: center; background: var(--glass-bg); padding: 5rem 5%;">
+            <h2 style="margin-bottom: 2rem;">¿Necesitas un proyecto a medida?</h2>
+            <a href="contact.html" class="btn-primary">SOLICITAR PRESUPUESTO</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">DANYTECH</div>
+        <p style="color: var(--text-dim);">© 2026 DANYTECH Soluciones de Red. Diseño Innovador y Vendedor.</p>
+        <div class="social-links">
+            <span style="margin-left: 1rem; cursor: pointer; color: var(--accent-blue);">LinkedIn</span>
+            <span style="margin-left: 1rem; cursor: pointer; color: var(--accent-blue);">Instagram</span>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

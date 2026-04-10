@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | DANYTECH - Conéctate con nosotros</title>
+    <meta name="description" content="Contáctanos para presupuestos, soporte o asesoría técnica. Estamos para ayudarte.">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            padding: 10rem 5% 5rem;
+        }
+        
+        .contact-info h1 {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(90deg, var(--accent-blue), #fff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .info-item {
+            margin-bottom: 2.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-blue);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .info-text h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+        
+        .info-text p {
+            color: var(--text-dim);
+        }
+        
+        .contact-form-wrapper {
+            background: var(--glass-bg);
+            padding: 3rem;
+            border-radius: 30px;
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition-smooth);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+            background: rgba(255,255,255,0.1);
+        }
+        
+        textarea.form-control {
+            height: 150px;
+            resize: none;
+        }
+        
+        .map-section {
+            padding: 0 5% 5rem;
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 400px;
+            background: var(--glass-bg);
+            border-radius: 30px;
+            border: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: var(--text-dim);
+            text-align: center;
+        }
+
+        @media (max-width: 968px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                padding-top: 8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">DANYTECH</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="services.html">Servicios</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="contact.html" class="btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.8rem;">COTIZAR AHORA</a>
+    </header>
+
+    <main>
+        <div class="contact-container">
+            <div class="contact-info scroll-reveal">
+                <h1>Hablemos de tu próximo proyecto</h1>
+                <p style="margin-bottom: 3rem; color: var(--text-dim);">Estamos listos para brindarte la asesoría técnica que tu empresa necesita para escalar su infraestructura digital.</p>
+                
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h3>Ubicación</h3>
+                        <p>Av. Tecnológica 123, Ciudad de la Conectividad</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h3>Teléfono</h3>
+                        <p>+51 987 654 321</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h3>Email</h3>
+                        <p>ventas@danytech.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-wrapper scroll-reveal">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Nombre Completo</label>
+                        <input type="text" class="form-control" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" class="form-control" placeholder="juan@empresa.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Asunto</label>
+                        <input type="text" class="form-control" placeholder="Presupuesto para cableado" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensaje</label>
+                        <textarea class="form-control" placeholder="Cuéntanos sobre tus necesidades..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">ENVIAR MENSAJE</button>
+                </form>
+            </div>
+        </div>
+
+        <section class="map-section">
+            <div class="scroll-reveal" style="border-radius: 30px; overflow: hidden; border: 1px solid var(--glass-border); box-shadow: var(--neon-shadow);">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15606.326231940176!2d-77.0365!3d-12.0463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8d08e7039a5%3A0xc3f5c78a01f56a6!2sLima%2C%20Peru!5e0!3m2!1sen!2sus!4v1710150000000!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;" class="scroll-reveal">
+                <h3>Área de Cobertura</h3>
+                <p style="color: var(--text-dim);">Brindamos servicios en toda el área metropolitana y proyectos especiales a nivel nacional.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">DANYTECH</div>
+        <p style="color: var(--text-dim);">© 2026 DANYTECH Soluciones de Red. Diseño Innovador y Vendedor.</p>
+        <div class="social-links">
+            <span style="margin-left: 1rem; cursor: pointer; color: var(--accent-blue);">LinkedIn</span>
+            <span style="margin-left: 1rem; cursor: pointer; color: var(--accent-blue);">Instagram</span>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias! Tu mensaje ha sido enviado. Nos pondremos en contacto pronto.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
